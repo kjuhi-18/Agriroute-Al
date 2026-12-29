@@ -1,0 +1,4 @@
+Crop,Total_Records,Total_Columns,Unique_Districts,Unique_Markets,Unique_Varieties,Unique_Grades,Start_Date,End_Date,Memory_MB
+Onion,61991,16,25,184,8,2,2022-01-01,2025-12-31,14.73
+Tomato,41620,16,18,98,2,2,2022-01-01,2025-12-31,9.85
+Potato,26940,16,19,81,2,2,2022-01-01,2025-12-31,6.42

@@ -1,0 +1,121 @@
+year_file,Commodity,District,Market,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,Commodity_Code
+mandi_daily_2022.parquet,Onion,Pune,Pune (Moshi),Local,FAQ,2022-08-11,400.0,12000.0,6200.0,23
+mandi_daily_2022.parquet,Onion,Nashik,Lasalgaon,Other,FAQ,2022-11-10,3000.0,5660.0,5580.0,23
+mandi_daily_2022.parquet,Onion,Pune,Pune (Manjri),Local,FAQ,2022-07-22,4000.0,6000.0,5000.0,23
+mandi_daily_2022.parquet,Onion,Pune,Junnar (Alephata),Other,FAQ,2022-11-01,3030.0,7577.0,4545.0,23
+mandi_daily_2022.parquet,Onion,Sholapur,Akluj,Red,FAQ,2022-07-27,3500.0,5000.0,4500.0,23
+mandi_daily_2022.parquet,Onion,Raigad,Pen,Red,FAQ,2022-02-10,4000.0,4200.0,4000.0,23
+mandi_daily_2022.parquet,Onion,Raigad,Pen,Red,FAQ,2022-02-15,4000.0,4200.0,4000.0,23
+mandi_daily_2022.parquet,Onion,Raigad,Pen,Red,FAQ,2022-02-14,4000.0,4200.0,4000.0,23
+mandi_daily_2022.parquet,Onion,Raigad,Pen,Red,FAQ,2022-02-07,3800.0,4000.0,3800.0,23
+mandi_daily_2022.parquet,Onion,Raigad,Pen,Red,FAQ,2022-11-26,3800.0,4000.0,3800.0,23
+mandi_daily_2022.parquet,Potato,Nagpur,Nagpur,Other,FAQ,2022-01-22,7000.0,13000.0,11500.0,24
+mandi_daily_2022.parquet,Potato,Pune,Pune (Manjri),Other,FAQ,2022-07-23,4000.0,5000.0,4500.0,24
+mandi_daily_2022.parquet,Potato,Thane,Murbad,Other,FAQ,2022-02-27,3500.0,4500.0,4000.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-10-03,3800.0,4000.0,3800.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-09-28,3600.0,3800.0,3600.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-09-30,3600.0,3800.0,3600.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-09-10,3600.0,3800.0,3600.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-10-19,3600.0,3800.0,3600.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-09-08,3600.0,3800.0,3600.0,24
+mandi_daily_2022.parquet,Potato,Raigad,Pen,Other,FAQ,2022-10-16,3600.0,3800.0,3600.0,24
+mandi_daily_2022.parquet,Tomato,Raigad,Pen,Local,FAQ,2022-06-28,7600.0,7800.0,7600.0,78
+mandi_daily_2022.parquet,Tomato,Raigad,Pen,Local,FAQ,2022-06-25,7600.0,7800.0,7600.0,78
+mandi_daily_2022.parquet,Tomato,Nagpur,Nagpur,Local,FAQ,2022-03-26,3000.0,8000.0,7500.0,78
+mandi_daily_2022.parquet,Tomato,Raigad,Pen,Local,FAQ,2022-06-15,7400.0,7600.0,7400.0,78
+mandi_daily_2022.parquet,Tomato,Raigad,Pen,Local,FAQ,2022-06-10,7400.0,7600.0,7400.0,78
+mandi_daily_2022.parquet,Tomato,Ratnagiri,Ratnagiri (Nachane),Other,FAQ,2022-05-30,7000.0,7500.0,7200.0,78
+mandi_daily_2022.parquet,Tomato,Ratnagiri,Ratnagiri (Nachane),Other,FAQ,2022-06-03,7000.0,7500.0,7200.0,78
+mandi_daily_2022.parquet,Tomato,Ratnagiri,Ratnagiri (Nachane),Other,FAQ,2022-06-02,7000.0,7500.0,7200.0,78
+mandi_daily_2022.parquet,Tomato,Ratnagiri,Ratnagiri (Nachane),Other,FAQ,2022-06-01,7000.0,7500.0,7200.0,78
+mandi_daily_2022.parquet,Tomato,Raigad,Pen,Local,FAQ,2022-06-08,7200.0,7400.0,7200.0,78
+mandi_daily_2023.parquet,Onion,Pune,Junnar (Alephata),Other,FAQ,2023-02-23,25000.0,105000.0,75000.0,23
+mandi_daily_2023.parquet,Onion,Thane,Kalyan,1st Sort,FAQ,2023-12-07,45000.0,55000.0,50000.0,23
+mandi_daily_2023.parquet,Onion,Akola,Akola,Other,FAQ,2023-07-21,10000.0,16000.0,15000.0,23
+mandi_daily_2023.parquet,Onion,Kolhapur,Kolhapur,Other,FAQ,2023-08-04,6000.0,18000.0,13000.0,23
+mandi_daily_2023.parquet,Onion,Dhule,Dhule,Red,FAQ,2023-06-28,5700.0,7275.0,6800.0,23
+mandi_daily_2023.parquet,Onion,Nagpur,Nagpur,White,FAQ,2023-10-30,5000.0,6400.0,6250.0,23
+mandi_daily_2023.parquet,Onion,Nagpur,Nagpur,White,FAQ,2023-11-02,5500.0,6500.0,6250.0,23
+mandi_daily_2023.parquet,Onion,Nagpur,Nagpur,White,FAQ,2023-10-28,5000.0,6400.0,6050.0,23
+mandi_daily_2023.parquet,Onion,Nagpur,Kamthi,Local,FAQ,2023-11-06,5500.0,6500.0,6000.0,23
+mandi_daily_2023.parquet,Onion,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar,Other,FAQ,2023-10-29,2000.0,6000.0,6000.0,23
+mandi_daily_2023.parquet,Potato,Thane,Kalyan,Other,FAQ,2023-09-18,10000.0,18000.0,14000.0,24
+mandi_daily_2023.parquet,Potato,Akola,Akola,Other,FAQ,2023-11-03,1000.0,14000.0,13000.0,24
+mandi_daily_2023.parquet,Potato,Akola,Akola,Other,FAQ,2023-07-21,10000.0,13500.0,12000.0,24
+mandi_daily_2023.parquet,Potato,Sholapur,Solapur,Local,FAQ,2023-08-23,8000.0,14500.0,10600.0,24
+mandi_daily_2023.parquet,Potato,Thane,Kalyan,Other,FAQ,2023-05-25,8000.0,10000.0,9000.0,24
+mandi_daily_2023.parquet,Potato,Kolhapur,Vadgaonpeth,Other,FAQ,2023-03-14,5000.0,6000.0,5500.0,24
+mandi_daily_2023.parquet,Potato,Nagpur,Kamthi,Local,FAQ,2023-11-10,3000.0,4000.0,3500.0,24
+mandi_daily_2023.parquet,Potato,Raigad,Pen,Other,FAQ,2023-01-11,3400.0,3600.0,3400.0,24
+mandi_daily_2023.parquet,Potato,Raigad,Pen,Other,FAQ,2023-01-27,3200.0,3400.0,3200.0,24
+mandi_daily_2023.parquet,Potato,Raigad,Pen,Other,FAQ,2023-01-23,3200.0,3400.0,3200.0,24
+mandi_daily_2023.parquet,Tomato,Thane,Kalyan,Other,FAQ,2023-07-24,10000.0,30000.0,29000.0,78
+mandi_daily_2023.parquet,Tomato,Ahmednagar,Shrirampur,Other,FAQ,2023-07-26,15000.0,20000.0,19000.0,78
+mandi_daily_2023.parquet,Tomato,Ahmednagar,Shrirampur,Other,FAQ,2023-07-23,15000.0,20000.0,18000.0,78
+mandi_daily_2023.parquet,Tomato,Ahmednagar,Shrirampur,Other,FAQ,2023-07-27,15000.0,20000.0,17500.0,78
+mandi_daily_2023.parquet,Tomato,Ahmednagar,Shrirampur,Other,FAQ,2023-07-21,15000.0,20000.0,17500.0,78
+mandi_daily_2023.parquet,Tomato,Thane,Kalyan,Other,FAQ,2023-07-13,15000.0,17000.0,16000.0,78
+mandi_daily_2023.parquet,Tomato,Nagpur,Hingna,Other,FAQ,2023-08-03,7000.0,15000.0,15000.0,78
+mandi_daily_2023.parquet,Tomato,Pune,Manchar,Other,FAQ,2023-07-16,15000.0,15000.0,15000.0,78
+mandi_daily_2023.parquet,Tomato,Nagpur,Nagpur,Local,FAQ,2023-07-31,11000.0,16000.0,14750.0,78
+mandi_daily_2023.parquet,Tomato,Chattrapati Sambhajinagar,Chattrapati Sambhajinagar,Other,FAQ,2023-08-01,13000.0,16000.0,14500.0,78
+mandi_daily_2024.parquet,Onion,Nashik,Kalvan,Red,FAQ,2024-12-23,917588483.0,917588483.0,917588483.0,23
+mandi_daily_2024.parquet,Onion,Thane,Kalyan,1st Sort,FAQ,2024-03-01,20000.0,22000.0,21000.0,23
+mandi_daily_2024.parquet,Onion,Satara,Karad,Other,FAQ,2024-11-10,3000.0,7000.0,7000.0,23
+mandi_daily_2024.parquet,Onion,Thane,Kalyan,1st Sort,FAQ,2024-11-19,6500.0,7000.0,6750.0,23
+mandi_daily_2024.parquet,Onion,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,Other,FAQ,2024-11-27,5300.0,7000.0,6505.0,23
+mandi_daily_2024.parquet,Onion,Pune,Junnar,Other,FAQ,2024-11-07,3000.0,7110.0,6500.0,23
+mandi_daily_2024.parquet,Onion,Satara,Karad,Other,FAQ,2024-11-09,3000.0,6500.0,6500.0,23
+mandi_daily_2024.parquet,Onion,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,Other,FAQ,2024-11-28,5400.0,6905.0,6500.0,23
+mandi_daily_2024.parquet,Onion,Pune,Junnar (Alephata),Other,FAQ,2024-11-08,4000.0,7010.0,6500.0,23
+mandi_daily_2024.parquet,Onion,Nashik,Kalvan,Other,FAQ,2024-12-10,5000.0,7500.0,6500.0,23
+mandi_daily_2024.parquet,Potato,Pune,Pune,Local,FAQ,2024-02-18,14000.0,18000.0,16000.0,24
+mandi_daily_2024.parquet,Potato,Thane,Kalyan,Other,FAQ,2024-03-04,10000.0,20000.0,15000.0,24
+mandi_daily_2024.parquet,Potato,Pune,Junnar (Otur),Local,FAQ,2024-03-19,3000.0,8100.0,6000.0,24
+mandi_daily_2024.parquet,Potato,Nagpur,Kamthi,Local,FAQ,2024-06-25,4500.0,5500.0,5000.0,24
+mandi_daily_2024.parquet,Potato,Satara,Vai,Local,FAQ,2024-08-06,4000.0,5000.0,4500.0,24
+mandi_daily_2024.parquet,Potato,Sholapur,Akluj,Other,FAQ,2024-01-29,3000.0,4500.0,4000.0,24
+mandi_daily_2024.parquet,Potato,Nagpur,Kamthi,Local,FAQ,2024-09-27,3500.0,4500.0,4000.0,24
+mandi_daily_2024.parquet,Potato,Satara,Vai,Local,FAQ,2024-11-24,3000.0,4500.0,4000.0,24
+mandi_daily_2024.parquet,Potato,Nagpur,Kamthi,Local,FAQ,2024-09-15,3000.0,4500.0,4000.0,24
+mandi_daily_2024.parquet,Potato,Nagpur,Ramtek,Local,FAQ,2024-09-07,1800.0,4000.0,3900.0,24
+mandi_daily_2024.parquet,Tomato,Ratnagiri,Ratnagiri (Nachane),Other,FAQ,2024-10-14,40000.0,50000.0,45000.0,78
+mandi_daily_2024.parquet,Tomato,Jalgaon,Bhusaval,Other,FAQ,2024-07-13,9000.0,9000.0,9000.0,78
+mandi_daily_2024.parquet,Tomato,Pune,Pune (Manjri),Other,FAQ,2024-06-03,8000.0,10000.0,9000.0,78
+mandi_daily_2024.parquet,Tomato,Jalgaon,Bhusaval,Other,FAQ,2024-07-12,8500.0,9000.0,9000.0,78
+mandi_daily_2024.parquet,Tomato,Thane,Kalyan,Other,FAQ,2024-07-19,8000.0,9000.0,8500.0,78
+mandi_daily_2024.parquet,Tomato,Thane,Kalyan,Other,FAQ,2024-07-18,8000.0,9000.0,8500.0,78
+mandi_daily_2024.parquet,Tomato,Thane,Kalyan,Other,FAQ,2024-07-12,8000.0,9000.0,8500.0,78
+mandi_daily_2024.parquet,Tomato,Nagpur,Nagpur,Local,FAQ,2024-07-03,4000.0,10000.0,8500.0,78
+mandi_daily_2024.parquet,Tomato,Thane,Kalyan,Other,FAQ,2024-07-16,8000.0,9000.0,8500.0,78
+mandi_daily_2024.parquet,Tomato,Jalgaon,Jalgaon,Other,FAQ,2024-07-15,7500.0,9000.0,8200.0,78
+mandi_daily_2025.parquet,Onion,Pune,Junnar (Alephata),Other,Local,2025-08-19,10000.0,55000.0,25000.0,23
+mandi_daily_2025.parquet,Onion,Thane,Kalyan,1st Sort,FAQ,2025-09-30,11000.0,13000.0,12000.0,23
+mandi_daily_2025.parquet,Onion,Thane,Kalyan,1st Sort,Local,2025-09-29,10000.0,12000.0,11000.0,23
+mandi_daily_2025.parquet,Onion,Pune,Pune,Local,Local,2025-07-14,5000.0,17000.0,11000.0,23
+mandi_daily_2025.parquet,Onion,Pune,Pune,Local,Local,2025-09-14,4000.0,15000.0,9500.0,23
+mandi_daily_2025.parquet,Onion,Thane,Kalyan,1st Sort,Local,2025-04-23,1600.0,8800.0,7800.0,23
+mandi_daily_2025.parquet,Onion,Thane,Kalyan,2nd Sort,Local,2025-06-30,1000.0,13000.0,6500.0,23
+mandi_daily_2025.parquet,Onion,Nashik,Pimpalgaon Baswant (Saykheda),Red,Local,2025-01-27,3951.0,4061.0,4055.0,23
+mandi_daily_2025.parquet,Onion,Nagpur,Kamthi,Local,Local,2025-05-16,1100.0,5000.0,4000.0,23
+mandi_daily_2025.parquet,Onion,Kolhapur,Vadgaonpeth,Local,FAQ,2025-01-08,3000.0,4000.0,3600.0,23
+mandi_daily_2025.parquet,Potato,Pune,Pune,Local,Local,2025-07-14,12000.0,20000.0,16000.0,24
+mandi_daily_2025.parquet,Potato,Sholapur,Solapur,Local,Local,2025-08-04,2500.0,8600.0,5200.0,24
+mandi_daily_2025.parquet,Potato,Nagpur,Hingna,Local,FAQ,2025-01-08,5000.0,5000.0,5000.0,24
+mandi_daily_2025.parquet,Potato,Chandrapur,Chandrapur (Ganjwad) APMC,Other,Local,2025-12-31,4000.0,6000.0,5000.0,24
+mandi_daily_2025.parquet,Potato,Thane,Bhivandi,Other,Local,2025-06-03,3500.0,5500.0,4500.0,24
+mandi_daily_2025.parquet,Potato,Thane,Murbad,Other,FAQ,2025-01-20,3000.0,4000.0,3500.0,24
+mandi_daily_2025.parquet,Potato,Thane,Murbad,Other,Local,2025-07-15,3000.0,4000.0,3500.0,24
+mandi_daily_2025.parquet,Potato,Satara,Vai,Local,FAQ,2025-01-08,2800.0,3500.0,3200.0,24
+mandi_daily_2025.parquet,Potato,Ahmednagar,Rahata,Other,Local,2025-08-05,3002.0,3002.0,3002.0,24
+mandi_daily_2025.parquet,Potato,Nagpur,Kamthi,Local,FAQ,2025-01-05,2500.0,3500.0,3000.0,24
+mandi_daily_2025.parquet,Tomato,Pune,Pune,Local,Local,2025-01-28,6000.0,15000.0,10500.0,78
+mandi_daily_2025.parquet,Tomato,Pune,Pune,Local,Local,2025-01-29,6000.0,15000.0,10500.0,78
+mandi_daily_2025.parquet,Tomato,Ratnagiri,Ratnagiri (Nachane),Other,Local,2025-05-09,8000.0,11000.0,9000.0,78
+mandi_daily_2025.parquet,Tomato,Pune,Pune (Moshi),Local,FAQ,2025-01-17,8000.0,10000.0,9000.0,78
+mandi_daily_2025.parquet,Tomato,Raigad,Panvel,Other,Local,2025-08-05,6000.0,7000.0,6500.0,78
+mandi_daily_2025.parquet,Tomato,Raigad,Panvel,Other,Local,2025-07-29,6000.0,7000.0,6500.0,78
+mandi_daily_2025.parquet,Tomato,Raigad,Panvel,Other,Local,2025-08-10,6000.0,7000.0,6500.0,78
+mandi_daily_2025.parquet,Tomato,Raigad,Panvel,Other,Local,2025-08-11,6000.0,7000.0,6500.0,78
+mandi_daily_2025.parquet,Tomato,Raigad,Panvel,Other,Local,2025-07-28,6000.0,7000.0,6500.0,78
+mandi_daily_2025.parquet,Tomato,Sangli,Vita,Other,Local,2025-02-21,4000.0,8000.0,6500.0,78

@@ -1,0 +1,2 @@
+year,State,District,Market,Commodity,Variety,Arrival_Date,Min_Price,Max_Price,Modal_Price,Reason,Status,Action
+2024,Maharashtra,Nashik,Kalvan,Onion,Red,2024-12-23,917588483,917588483,917588483,"Extreme price compared with nearby observations; all three price fields are identical",Review Required,"Preserve raw record; investigate before excluding from analysis"

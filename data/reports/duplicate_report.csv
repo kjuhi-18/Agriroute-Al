@@ -1,0 +1,5 @@
+file,total_rows,unique_rows,exact_duplicate_extra_rows,business_duplicate_groups,business_duplicate_extra_rows
+mandi_daily_2022.parquet,4476887,4476887,0,0,0
+mandi_daily_2023.parquet,4415064,4415064,0,0,0
+mandi_daily_2024.parquet,5527169,5527169,0,0,0
+mandi_daily_2025.parquet,5827604,5827604,0,0,0

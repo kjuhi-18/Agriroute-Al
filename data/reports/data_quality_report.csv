@@ -1,0 +1,5 @@
+file,total_rows,earliest_date,latest_date,missing_state,missing_district,missing_market,missing_commodity,missing_variety,missing_grade,missing_arrival_date,missing_min_price,missing_max_price,missing_modal_price,missing_commodity_code,nonpositive_min_price,nonpositive_max_price,nonpositive_modal_price,invalid_price_range,modal_outside_range,nonfinite_prices
+mandi_daily_2022.parquet,4476887,2022-01-01,2022-12-31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4630.0,8244.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mandi_daily_2023.parquet,4415064,2023-01-01,2023-12-31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2583.0,7114.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mandi_daily_2024.parquet,5527169,2024-01-01,2024-12-31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6754.0,5404.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mandi_daily_2025.parquet,5827604,2025-01-01,2025-12-31,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4418.0,4718.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

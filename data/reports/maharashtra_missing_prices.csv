@@ -1,0 +1,13 @@
+year_file,Commodity,total_records,missing_min,missing_max,both_missing,either_missing
+mandi_daily_2022.parquet,Onion,14713,0.0,0.0,0.0,0.0
+mandi_daily_2022.parquet,Potato,6273,0.0,0.0,0.0,0.0
+mandi_daily_2022.parquet,Tomato,10480,0.0,0.0,0.0,0.0
+mandi_daily_2023.parquet,Onion,16266,0.0,0.0,0.0,0.0
+mandi_daily_2023.parquet,Potato,7243,0.0,0.0,0.0,0.0
+mandi_daily_2023.parquet,Tomato,10869,0.0,0.0,0.0,0.0
+mandi_daily_2024.parquet,Onion,16744,0.0,0.0,0.0,0.0
+mandi_daily_2024.parquet,Potato,7221,0.0,0.0,0.0,0.0
+mandi_daily_2024.parquet,Tomato,10765,0.0,0.0,0.0,0.0
+mandi_daily_2025.parquet,Onion,14268,0.0,0.0,0.0,0.0
+mandi_daily_2025.parquet,Potato,6203,0.0,0.0,0.0,0.0
+mandi_daily_2025.parquet,Tomato,9506,0.0,0.0,0.0,0.0

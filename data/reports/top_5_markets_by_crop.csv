@@ -1,0 +1,16 @@
+Crop,District,Market,Total_Records,First_Date,Last_Date
+Onion,Nagpur,Nagpur,1540,2022-01-01,2025-11-01
+Onion,Nashik,Lasalgaon,1254,2022-01-01,2025-11-03
+Onion,Nashik,Pimpalgaon,1248,2022-01-01,2025-11-03
+Onion,Nashik,Manmad,1239,2022-01-01,2025-11-03
+Onion,Pune,Pune (Pimpri),1203,2022-01-01,2025-11-03
+Potato,Pune,Pune (Khadiki),1194,2022-01-01,2025-11-02
+Potato,Pune,Pune (Manjri),1191,2022-01-01,2025-11-01
+Potato,Pune,Pune (Moshi),1118,2022-01-01,2025-11-01
+Potato,Pune,Pune,1082,2022-01-02,2025-11-04
+Potato,Ahmednagar,Shrirampur,1075,2022-01-01,2025-10-29
+Tomato,Nagpur,Nagpur,1862,2022-01-02,2025-11-03
+Tomato,Pune,Pune (Pimpri),1312,2022-01-01,2025-11-04
+Tomato,Pune,Pune (Manjri),1242,2022-01-01,2025-10-28
+Tomato,Nagpur,Kamthi,1223,2022-01-01,2025-11-04
+Tomato,Pune,Pune (Khadiki),1196,2022-01-01,2025-10-31

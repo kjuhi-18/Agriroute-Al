@@ -1,0 +1,4 @@
+Crop,Total_Records,Total_Missing_Values,Exact_Duplicates,Business_Key_Duplicates,Nonpositive_Price_Records,Invalid_Price_Ranges,Modal_Outside_Range,Invalid_Dates,Text_Whitespace_Issues,Flagged_Anomalies
+Onion,61991,0,0,0,0,0,0,0,0,1
+Tomato,41620,0,0,0,0,0,0,0,0,0
+Potato,26940,0,0,0,0,0,0,0,0,0
